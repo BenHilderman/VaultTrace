@@ -1,0 +1,41 @@
+{
+  "name": "vaulttrace",
+  "version": "1.0.0",
+  "description": "Privacy-first encrypted debug vault — paste logs, redact secrets, encrypt at rest, and get AI-powered triage",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "keywords": [
+    "debug-vault",
+    "log-analysis",
+    "secret-redaction",
+    "encryption-at-rest",
+    "error-clustering",
+    "stack-trace-grouping",
+    "sre",
+    "devops",
+    "groq",
+    "llm",
+    "privacy-first"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "connect-pg-simple": "^10.0.0",
+    "express": "^4.21.0",
+    "express-rate-limit": "^8.2.1",
+    "express-session": "^1.18.0",
+    "groq-sdk": "^0.8.0",
+    "otpauth": "^9.5.0",
+    "pg": "^8.18.0",
+    "qrcode": "^1.5.4"
+  },
+  "devDependencies": {
+    "supertest": "^7.0.0",
+    "vitest": "^3.0.0"
+  }
+}
